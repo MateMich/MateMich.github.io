@@ -328,16 +328,6 @@ EXPERIENCE = [
 ]
 
 OWN_FOR_CV = [
-    dict(name="Zenith Rush 2", url="/zenithrush2.html", img="/images/zenithrush2/tokyo.jpg",
-         line="Wyścigi na czas na 30 trasach dookoła świata, z mapą świata 3D, autami i ulepszeniami. W weryfikacji na GameDistribution.",
-         tech="Unity, C#, WebGL"),
-    dict(name="Zenith Rush", url="/zenithrush.html", img="/images/zenithrush/zenith1.png",
-         line="Wyścigi na czas z ulepszeniami i autami do odblokowania. Wydana na GameDistribution, można zagrać w przeglądarce.",
-         tech="Unity, C#, WebGL"),
-    dict(name="Chrono Drive", url="/carintime.html", img="/images/carintime/carintime0.png",
-         line="Samochodówka, w której manipulujesz czasem. Wydana na GameDistribution."),
-    dict(name="SpaceShift", url="/spaceshift.html", img="/images/spaceshift/spaceshift0.png",
-         line="Lot przez kolejne strefy galaktyki. Wydana na GameDistribution."),
     dict(name="CenyKart.pl", url="https://cenykart.pl/", img="/images/cenykart.png",
          line="Porównywarka cen kart kolekcjonerskich: oferty z ponad 40 sklepów, kalendarz premier i historia cen."),
     dict(name="PostawStrone.pl", url="https://postawstrone.pl/", img="/images/postawstrone.png",
@@ -349,6 +339,8 @@ OWN_FOR_CV = [
          tech="Unity, Python"),
     dict(name="Civilization Duel", url="/civduel.html", img="/images/civduel/civduel1.png",
          line="Karcianka strategiczna o władzę nad światem: gra online, z AI lub lokalnie, w przeglądarce."),
+    dict(name="Zenith Rush 2", url="/zenithrush2.html", img="/images/zenithrush2/tokyo.jpg",
+         line="Wyścigi na czas na 30 trasach dookoła świata, z mapą świata 3D. W weryfikacji na GameDistribution."),
     dict(name="Zenith Rush", url="/zenithrush.html", img="/images/zenithrush/zenith1.png",
          line="Wyścigi na czas z ulepszeniami i odblokowywaniem nowych aut, grywalne w przeglądarce."),
     dict(name="Chrono Drive", url="/carintime.html", img="/images/carintime/carintime0.png",
