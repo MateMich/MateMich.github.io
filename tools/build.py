@@ -61,6 +61,23 @@ PROJECTS = [
         ),
     ),
     dict(
+        slug="zenithrush2",
+        name="Zenith Rush 2",
+        tagline="Wyścigi na czas dookoła świata, od Krakowa po Tokio",
+        section="graj",
+        chip=("look", "Wkrótce"),
+        cover="images/zenithrush2/tokyo.jpg",
+        gallery=["images/zenithrush2/tokyo.jpg", "images/zenithrush2/monumentvalley.jpg", "images/zenithrush2/dubai.jpg"],
+        body=[
+            "Druga część Zenith Rush. Ścigasz się z czasem na 30 trasach w różnych miejscach świata: "
+            "od Krakowa i szkockich Highlands po Dubaj, Monument Valley i Tokio. Kolejną trasę wybierasz na trójwymiarowej mapie świata.",
+            "Po drodze zbierasz pieniądze, nitro i inne bonusy, omijasz przeszkody i uważasz na lód oraz plamy oleju. "
+            "Za wygrane kupujesz nowe auta i ulepszenia, a za dobre czasy zdobywasz medale.",
+        ],
+        note="Gra jest teraz w weryfikacji na GameDistribution. Kiedy zostanie opublikowana, zagrasz w nią tutaj.",
+        actions=[("Zagraj w pierwszą część", "/zenithrush.html")],
+    ),
+    dict(
         slug="carintime",
         name="Chrono Drive",
         tagline="Samochodówka, w której manipulujesz czasem",
@@ -311,6 +328,16 @@ EXPERIENCE = [
 ]
 
 OWN_FOR_CV = [
+    dict(name="Zenith Rush 2", url="/zenithrush2.html", img="/images/zenithrush2/tokyo.jpg",
+         line="Wyścigi na czas na 30 trasach dookoła świata, z mapą świata 3D, autami i ulepszeniami. W weryfikacji na GameDistribution.",
+         tech="Unity, C#, WebGL"),
+    dict(name="Zenith Rush", url="/zenithrush.html", img="/images/zenithrush/zenith1.png",
+         line="Wyścigi na czas z ulepszeniami i autami do odblokowania. Wydana na GameDistribution, można zagrać w przeglądarce.",
+         tech="Unity, C#, WebGL"),
+    dict(name="Chrono Drive", url="/carintime.html", img="/images/carintime/carintime0.png",
+         line="Samochodówka, w której manipulujesz czasem. Wydana na GameDistribution."),
+    dict(name="SpaceShift", url="/spaceshift.html", img="/images/spaceshift/spaceshift0.png",
+         line="Lot przez kolejne strefy galaktyki. Wydana na GameDistribution."),
     dict(name="CenyKart.pl", url="https://cenykart.pl/", img="/images/cenykart.png",
          line="Porównywarka cen kart kolekcjonerskich: oferty z ponad 40 sklepów, kalendarz premier i historia cen."),
     dict(name="PostawStrone.pl", url="https://postawstrone.pl/", img="/images/postawstrone.png",
